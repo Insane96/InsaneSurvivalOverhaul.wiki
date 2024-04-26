@@ -4,6 +4,7 @@ All the following stuff can be disabled from `Misc>Data Packs & Integrations`.
 * Prevent making Rich Soil Farmland. Is redauntant with Rich Farmland from bonemeal
 * Prevent planting onions. Rooted onions have been added
 * Nourishment is replaced with Vigour
+* Comfort increases healing
 
 ## Config Options
 * Set to false `enableStackableSoupItems`
