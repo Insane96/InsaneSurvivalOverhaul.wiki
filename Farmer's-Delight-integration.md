@@ -16,3 +16,4 @@ All the following stuff can be disabled from `Misc>Data Packs & Integrations`.
 * Crops growth changes (plant_growth_modifiers)
 * Crops hardness
 * Loot table changes to crops so they drop only one seed and drop ITR seeds
+* Stews and Soups are only craftable with pot
