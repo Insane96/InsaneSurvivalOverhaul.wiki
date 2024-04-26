@@ -3,6 +3,7 @@ All the following stuff can be disabled from `Misc>Data Packs & Integrations`.
 ## Changes
 * Prevent making Rich Soil Farmland. Is redauntant with Rich Farmland from bonemeal
 * Prevent planting onions. Rooted onions have been added
+* Nourishment is replaced with Vigour
 
 ## Config Options
 * Set to false `enableStackableSoupItems`
@@ -10,5 +11,7 @@ All the following stuff can be disabled from `Misc>Data Packs & Integrations`.
 * Rich soil boost chance set to 0.02 from 0.2
 
 ## Data Pack
-* Skillets, Knives and Backstabbing enchantment are disabled (removed recipes and from loot tables).
-* 
+* Skillets, Knives and Backstabbing enchantment are disabled (removed recipes and from loot tables and from EMI).
+* Crops growth changes (plant_growth_modifiers)
+* Crops hardness
+* Loot table changes to crops so they drop only one seed and drop ITR seeds
