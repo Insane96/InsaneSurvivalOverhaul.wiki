@@ -8,11 +8,11 @@ All the following stuff can be disabled from `Misc>Data Packs & Integrations`.
 
 ## Config Options
 * Set to false `enableStackableSoupItems`
-* Set to a really high value `wild_beetroots`, `wild_carrots` and `wild_potatoes` chance to generate, since ITR already adds them as wild crops
 
 ## Data Pack
 * Skillets, Knives and Backstabbing enchantment are disabled (removed recipes and from loot tables and from EMI).
 * Crops growth changes (plant_growth_modifiers)
 * Crops hardness
+* Removed duplicate wild crops generation
 * Loot table changes to crops so they drop only one seed and drop ITR seeds
 * Stews and Soups are only craftable with pot
