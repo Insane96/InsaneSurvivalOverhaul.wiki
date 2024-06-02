@@ -3,7 +3,7 @@ All the following stuff can be disabled from `Misc>Data Packs & Integrations`.
 ## Changes
 * Prevent making Rich Soil Farmland. Is redauntant with Rich Farmland from bonemeal
 * Prevent planting onions and rice. Rooted onions and rice seeds have been added
-* Nourishment is replaced with Vigour
+* Nourishment is replaced with Speed (or Vigour if Stamina mod is installed)
 * Comfort increases overtime healing speed
 
 ## Config Options
