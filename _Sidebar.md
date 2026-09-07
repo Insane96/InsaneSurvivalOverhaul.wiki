@@ -1,5 +1,12 @@
 ## [[Home]]
 
+## 1.21.1
+* [[Data Pack|[1.21.1]-Data-Pack]]
+* [[Json Configs|[1.21.1]-Json-Configs]]
+* [[Tags|[1.21.1]-Tags]]
+* [[Game Rules|[1.21.1]-Game-Rules]]
+* [[Porting Notes|[1.21.1]-Porting-Notes]]
+
 ## 1.20.1
 * [[Data Pack|[1.20.1]-Data Pack]]
 * [[Json Configs|[1.20.1]-Json-Configs]]
